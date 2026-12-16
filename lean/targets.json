@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234222-F1E0-FiniteAbelianCosetPartitionsHaveRepeatedSizes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1078d871f05f6258631f3f7398293a348b14c8d9e0776325ae60519f51185a3e",
+      "source": {
+        "revision": "e8e988366e178b42767ffee473bf44dcab35171b",
+        "path": "README.md",
+        "sha256": "7aed68c06a76caed8f8868d0e9995a4a103e4853b7690c9da23cd8e4421bf5bf",
+        "authors": [
+          "Marcel Herzog",
+          "Jochanan Schönheim"
+        ],
+        "locator": "Page 49, the final paragraph before the references to the section on covering congruences, where Erdős asks for a proof for finite abelian groups.",
+        "prior_credit": "Erdős presents the finite abelian question and credits Herzog and Schönheim. Berger, Felzenbaum and Fraenkel answer it for finite nilpotent groups. Sun's result for subnormal subgroups also gives the finite abelian answer."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite abelian group. Show that an exact partition of $G$ into $k\\ge 2$ left cosets $a_1H_1,\\ldots,a_kH_k$ cannot have pairwise distinct sizes $|a_1H_1|,\\ldots,|a_kH_k|$.",
+          "title": "Herzog–Schönheim conjecture for finite abelian groups and coset sizes",
+          "value": "This target captures the finite abelian question stated explicitly in 1977. It expresses the equal-size conclusion directly using the elements of the left cosets in the partition."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限阿贝尔群。证明若 $k\\ge 2$ 个左陪集 $a_1H_1,\\ldots,a_kH_k$ 给出 $G$ 的精确划分，则其大小 $|a_1H_1|,\\ldots,|a_kH_k|$ 不可能两两不同。",
+          "title": "有限阿贝尔群陪集大小的 Herzog–Schönheim 猜想",
+          "value": "命题对应 1977 年明确提出的有限阿贝尔群问题，直接用划分中的左陪集所含的元素来表达大小相同的结论。"
+        }
+      }
+    }
+  }
 }
